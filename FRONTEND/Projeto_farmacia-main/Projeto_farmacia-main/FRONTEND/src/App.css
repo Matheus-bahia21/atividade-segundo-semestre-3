@@ -1,0 +1,45 @@
+/* === Tema Global: Preto e Dourado === */
+:root {
+  /* Paleta: preto + verde */
+  --preto: #000000; /* fundo */
+  --preto-claro: #072012; /* painel / secundário (tom muito escuro entre preto e verde) */
+  --dourado: #2ecc71; /* usado como variável principal (agora verde) */
+  --branco: #ffffff; /* textos claros */
+  --cinza: #9bd7b3; /* tom de apoio/verdes suaves para textos secundários */
+  --erro: #ff4d4f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--preto);
+  color: var(--branco);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Centralização do conteúdo principal */
+main.content {
+  min-height: 80vh;
+  padding: 2rem 0;
+}
+
+/* Global responsivo - tipografia e espaçamentos */
+html { font-size: 16px; }
+@media (max-width: 768px) {
+  html { font-size: 15px; }
+  main.content { padding: 1.25rem 0; }
+}
+@media (min-width: 1024px) {
+  html { font-size: 17px; }
+  main.content { padding: 3rem 0; }
+}

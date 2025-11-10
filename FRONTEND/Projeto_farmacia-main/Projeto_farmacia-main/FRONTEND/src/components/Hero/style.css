@@ -1,0 +1,60 @@
+/* Hero styles — tema preto e dourado */
+
+.hero {
+	background: linear-gradient(180deg, var(--surface, #0b0b0b), #070707);
+	padding: 4rem 1rem;
+	text-align: center;
+	color: var(--gold, #e7e7e6);
+}
+
+.hero h2 {
+	font-size: 2.25rem;
+	margin: 0 0 0.5rem 0;
+	color: var(--gold, #f3f2f0);
+}
+
+.hero p {
+	color: var(--muted, #bdbdbd);
+	margin: 0 0 1rem 0;
+	font-size: 1.05rem;
+}
+
+.hero .btn {
+	margin: 0.5rem;
+	padding: 0.6rem 1.1rem;
+	border-radius: 8px;
+	background: var(--gold, #f1efe7);
+	color: #111;
+	text-decoration: none;
+	display: inline-block;
+}
+
+	.hero .btn-sec {
+		background: transparent;
+		border: 1px solid rgba(46, 204, 113, 0.18);
+		color: var(--gold, #eaf7ec);
+	}
+
+	.hero .btn:hover { background: var(--gold-dark, #1e8a47); transform: translateY(-2px); }
+	.hero .btn-sec:hover { background: rgba(46, 204, 113, 0.06); }
+
+@media (max-width: 600px) {
+	.hero { padding: 2.5rem 1rem; }
+	.hero h2 { font-size: 1.6rem; }
+	.hero p { font-size: 0.98rem; }
+}
+
+/* Additional responsive breakpoints */
+@media (max-width: 400px) {
+	.hero { padding: 2rem 0.8rem; }
+	.hero h2 { font-size: 1.4rem; }
+	.hero p { font-size: 0.9rem; }
+}
+
+@media (min-width: 1024px) {
+	.hero { padding: 6rem 2rem; text-align: left; }
+	.hero h2 { font-size: 3rem; }
+	.hero p { font-size: 1.1rem; max-width: 800px; }
+	.hero .btn { padding: 0.8rem 1.4rem; }
+}
+

@@ -1,0 +1,30 @@
+.sobre {
+  padding: 3rem 2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sobre h2 {
+  color: var(--dourado);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.sobre p {
+  color: var(--cinza);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .sobre { padding: 2rem 1rem; max-width: 100%; }
+  .sobre h2 { font-size: 1.6rem; }
+  .sobre p { font-size: 0.98rem; }
+}
+
+.sobre h3 {
+  color: var(--dourado);
+  margin-top: 2rem;
+  font-size: 1.3rem;
+}
